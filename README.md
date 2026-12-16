@@ -1,16 +1,15 @@
-## Hi there 👋
+Frishta Shawkat
 
-<!--
-**frishtashawkat/frishtashawkat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software and Informatics Engineering Student
 
-Here are some ideas to get you started:
+First-year student at Salahaddin University-Erbil, College of Engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently Learning
+
+* Java
+* Programming fundamentals
+* Software development
+
+Contact
+
+* Email: frishtashawkat11@gmail.com
